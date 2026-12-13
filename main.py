@@ -1,4 +1,7 @@
-"""Haunted House Knees — a one-line review of being human."""
+"""Haunted House Knees — a one-line review of being human.
+
+Writes the review to entry.txt in MAKEFUN_OUTPUT_DIR (fallback /output).
+"""
 
 import os
 
