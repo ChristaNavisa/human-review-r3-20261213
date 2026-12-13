@@ -1,0 +1,17 @@
+"""Haunted House Knees — a one-line review of being human."""
+
+import os
+
+TEXT = "Knees started narrating every staircase like a haunted house tour: ★★☆☆☆"
+
+
+def main() -> None:
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(TEXT + "\n")
+
+
+if __name__ == "__main__":
+    main()
